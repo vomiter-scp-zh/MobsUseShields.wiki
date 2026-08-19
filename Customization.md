@@ -1,3 +1,39 @@
+With datapack, you can define:
+
+*   whether a mob may spawn with a shield
+*   the chance that it spawns with one
+*   the minimum local difficulty required
+*   which shield item it uses
+*   how long it keeps blocking
+*   how long its shield cooldown lasts
+*   how often it checks whether it should continue blocking
+
+### Folder Structure
+
+Place your JSON files under:
+
+```
+data/<namespace>/mob_shield/<path>.json
+```
+
+Examples:
+
+```
+data/minecraft/mob_shield/zombie.json
+data/minecraft/mob_shield/piglin.json
+data/yourmod/mob_shield/custom_mob.json
+```
+
+These files are resolved by path into entity-type-style ids. For example:
+
+```
+data/minecraft/mob_shield/zombie.json   -> minecraft:zombie
+data/yourmod/mob_shield/foo/bar.json    -> yourmod:foo/bar
+```
+
+In practice, this means the file path should match the mob id you want to configure.
+
+
 ### Example JSON
 
 ```
